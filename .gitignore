@@ -1,0 +1,6 @@
+.venv/
+Stationery_dataset/
+__pycache__/
+*.ipynb_checkpoints/
+logs_final/
+logs_finetuning/
